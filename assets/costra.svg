@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 208" width="408" height="208" role="img" aria-labelledby="name description">
+<title id="name">Costra</title><desc id="description">Compare costs across AWS regions and see when Spot pricing makes sense. FastAPI, React, AWS Pricing API.</desc>
+<defs>
+ <linearGradient id="panel" x2="1" y2=".4"><stop stop-color="#fffaec"/><stop offset="1" stop-color="#fff3d7"/></linearGradient>
+ <radialGradient id="light" cx=".86" cy=".14" r=".68"><stop stop-color="#ffd398" stop-opacity=".88"/><stop offset=".75" stop-color="#ffd398" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#994315" opacity=".13"/></pattern>
+</defs>
+<style>
+ text{font-family:'Segoe UI',Arial,sans-serif}
+ .float{animation:bob 3.7s ease-in-out infinite alternate}
+ .pulse{animation:pulse 2.3s ease-in-out infinite alternate}
+ .trail{animation:dash 8s linear infinite}
+ .scan{animation:scan 3.6s ease-in-out infinite alternate}
+ .pan{animation:pan 4s ease-in-out infinite alternate}
+ @keyframes bob{to{transform:translateY(4px)}}@keyframes pulse{to{opacity:.32}}
+ @keyframes dash{to{stroke-dashoffset:-88}}
+ @keyframes scan{from{transform:translateY(-26px)}to{transform:translateY(26px)}}
+ @keyframes pan{0%,20%{transform:translateX(-6px)}80%,100%{transform:translateX(6px)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="407" height="207" rx="16" fill="url(#panel)" stroke="#e6ca97"/>
+<rect width="408" height="208" rx="16" fill="url(#light)"/>
+<rect x="257" y="7" width="145" height="98" rx="14" fill="url(#dots)"/>
+<text x="20" y="30" font-size="11.3" fill="#994315" letter-spacing="1.3" font-weight="700">03  /  CLOUD ENGINEERING</text>
+<text x="18" y="73" font-weight="700" font-size="31" style="font-family:Georgia,serif;font-style:italic" letter-spacing="-.75" fill="#143f33">Costra</text>
+<g transform="translate(277 13)" stroke="#994315" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M22 58a17 17 0 0 1 0-34a26 26 0 0 1 49 0a21 21 0 1 1 11 34Z" fill="#ffe9b7"/>
+   <g fill="#95c39c" stroke-width="2.3"><rect x="25" y="38" width="12" height="40" rx="3"/><rect x="49" y="49" width="12" height="29" rx="3"/><rect x="73" y="60" width="12" height="18" rx="3"/></g>
+   <path d="M26 24l27 11 14-5 22 15m-12 0h12V33" stroke="#1c623d" stroke-width="3.6" class="pulse"/>
+   <path d="M14 84h84" opacity=".55"/></g>
+<text font-size="16.4" x="20" y="119" fill="#2c4539">Compare costs across AWS regions<tspan x="20" y="141">and see when Spot pricing makes sense.</tspan></text>
+<g transform="translate(19 164)"><rect width="69" height="25" rx="7" fill="#994315" opacity=".115"/><text x="34.5" y="17" text-anchor="middle" fill="#994315" font-size="12.6" font-weight="600">FastAPI</text></g>
+<g transform="translate(95 164)"><rect width="56" height="25" rx="7" fill="#994315" opacity=".115"/><text x="28" y="17" text-anchor="middle" fill="#994315" font-size="12.6" font-weight="600">React</text></g>
+<g transform="translate(158 164)"><rect width="124" height="25" rx="7" fill="#994315" opacity=".115"/><text x="62" y="17" text-anchor="middle" fill="#994315" font-size="12.6" font-weight="600">AWS Pricing API</text></g>
+<path d="M371 182l13-13m-12 0h12v12" stroke="#994315" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

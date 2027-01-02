@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 328" width="960" height="328" role="img" aria-labelledby="title desc">
+  <title id="title">Quadcopter avionics and ground station</title>
+  <desc id="desc">A Raspberry Pi runs YOLOv8 for onboard vision. A Pixhawk running ArduPilot handles flight control. MAVLink carries telemetry between the aircraft and Mission Planner on the ground.</desc>
+  <style>
+    text {font-family: "Segoe UI",Arial,sans-serif;fill:#184b3e}
+    .label {font: bold 18px "Segoe UI",Arial,sans-serif;letter-spacing:2px;fill:currentColor}
+    .name {font-size:32px;font-weight:700;letter-spacing:-1px}
+    .detail {font-size:25px;fill:#325f4e}
+    .turn {animation:spin 4s linear infinite}
+    .signal {animation:flow 2s linear infinite}
+    @keyframes spin {to {transform:rotate(360deg)}}
+    @keyframes flow {to {stroke-dashoffset:-56}}
+    @media (max-width:480px) {
+      .label {font-size:24px;letter-spacing:0}
+      .detail {font-size:29px}
+      .part .label {transform:translateX(-39px)}
+      .part g,.part path {display:none}
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .turn,.signal {animation:none}
+    }
+  </style>
+  <defs>
+    <linearGradient id="panel" x2="1" y2=".65">
+      <stop stop-color="#fff6df"/><stop offset="1" stop-color="#ffedcb"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffb461" stop-opacity=".3"/><stop offset="1" stop-color="#ffb461" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sweep">
+      <stop stop-color="#fff6df" stop-opacity=".08"/><stop offset=".7" stop-color="#86b987" stop-opacity=".11"/><stop offset="1" stop-color="#74ac7d" stop-opacity=".21"/>
+    </radialGradient>
+    <linearGradient id="alloy" x2=".22" y2="1">
+      <stop stop-color="#fff6df"/><stop offset=".27" stop-color="#96c29a"/><stop offset=".65" stop-color="#5c9271"/><stop offset="1" stop-color="#184b3e"/>
+    </linearGradient>
+    <linearGradient id="blade">
+      <stop stop-color="#1a503f"/><stop offset=".5" stop-color="#387d5a"/><stop offset="1" stop-color="#68a374"/>
+    </linearGradient>
+    <linearGradient id="shell" x2="1" y2=".4">
+      <stop stop-color="#86b987"/><stop offset=".19" stop-color="#225d47"/><stop offset=".82" stop-color="#174238"/><stop offset="1" stop-color="#447d5f"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#c8a060" opacity=".26"/>
+    </pattern>
+    <pattern id="mapGrid" width="17" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 17V0H17" fill="none" stroke="#488557" stroke-opacity=".28"/>
+    </pattern>
+    <path id="plate" d="M-24-51-34-28-31 41-20 63H20L31 41 34-28 24-51Z"/>
+    <g id="bolt">
+      <circle r="3" fill="#15382d" stroke="#76ab79"/>
+      <path d="m-1.6 1.6 3.2-3.2" stroke="#fff6df"/>
+    </g>
+    <g id="arm">
+      <path d="M0-14 57-11 99-9Q112 0 99 9L57 11 0 14Z" fill="url(#alloy)" stroke="#163c32" stroke-width="3"/>
+      <path d="M0-10 96-7V7L0 10Z" fill="#15382d"/>
+      <path d="M0-6 91-4M0 5 91 4" stroke="#548866" fill="none" stroke-width="2"/>
+      <path d="M21-2H80" stroke="currentColor" stroke-width="2.4"/>
+      <path d="M31-12V12M58-11V11M82-9V9" stroke="url(#alloy)" stroke-width="6"/>
+      <path d="M29-11V11M56-10V10M80-8V8" stroke="#a6d19d" stroke-width="2"/>
+      <rect x="29" y="-4" width="4" height="8" fill="#113c31"/>
+      <circle cx="99" r="20" fill="#12362b" stroke="url(#alloy)" stroke-width="3"/>
+    </g>
+    <g id="prop">
+      <path d="M3-4C18-5 27-16 53-13L62-10Q65-9 63-4C54 5 29 9 13 6L3 4Z" fill="url(#blade)" stroke="#184b3e"/>
+      <path d="M4 4Q48 0 63-8C63-1 36 10 13 6Z" fill="#153f32" opacity=".85"/>
+      <path d="M52-13 55 0 61-3 59-11Z" fill="currentColor"/>
+      <path d="M21-8Q39-14 52-12" fill="none" stroke="#fff6df"/>
+    </g>
+    <g id="rotor">
+      <circle r="66" fill="url(#sweep)" stroke="#5a8961" stroke-width=".9" stroke-opacity=".7"/>
+      <circle r="61" fill="none" stroke="#325f4e" stroke-dasharray="1 5" opacity=".34"/>
+      <circle r="53" fill="none" stroke="#689853" stroke-width="8" stroke-dasharray="67 30 35 35" opacity=".09"/>
+      <path d="M-66 0a66 66 0 0 1 33-57M66 0a66 66 0 0 1-33 57" stroke="#447f5c" stroke-width="2" fill="none"/>
+      <circle r="16" fill="#184b3e" stroke="currentColor" stroke-dasharray="3 2" stroke-width="2.5"/>
+      <g class="turn">
+        <use xlink:href="#prop"/><use xlink:href="#prop" transform="rotate(180)"/>
+      </g>
+      <circle r="10" fill="url(#alloy)" stroke="#184b3e" stroke-width="2"/>
+      <circle r="6" fill="#184b3e" stroke="#fff6df"/>
+      <path d="m-3 0 1.5-2.6h3L3 0 1.5 2.6h-3Z" fill="currentColor"/>
+    </g>
+    <g id="waypoint">
+      <circle r="5.4" fill="#fff6df" stroke="#b6491b" stroke-width="2"/>
+      <circle r="1.6" fill="#b6491b"/>
+    </g>
+  </defs>
+
+  <rect width="960" height="328" rx="20" fill="url(#panel)"/>
+  <rect width="960" height="328" rx="20" fill="url(#grid)"/>
+  <ellipse cx="450" cy="164" rx="320" ry="164" fill="url(#halo)"/>
+  <rect x=".75" y=".75" width="958.5" height="326.5" rx="19.5" fill="none" stroke="#d7b584" stroke-width="1.5"/>
+  <g transform="translate(450 164)" fill="none" stroke="#618c59" stroke-opacity=".28">
+    <circle r="119" stroke-dasharray="4 9"/>
+    <circle r="148"/>
+    <circle r="144" stroke-dasharray="1 7" stroke-width="5"/>
+    <path d="M0-155V155M-179 0H179" stroke-dasharray="5 5"/>
+    <path d="M-6-144 0-154 6-144M-6 144 0 154 6 144" stroke-width="2"/>
+  </g>
+
+  <!-- Four arms and counter-rotating propeller pairs -->
+  <g transform="translate(450 164)">
+    <g color="#b1d8a2">
+      <use xlink:href="#arm" transform="translate(0 -6) rotate(-36) scale(1.29 1)"/>
+      <use xlink:href="#arm" transform="translate(0 -6) scale(-1 1) rotate(-36) scale(1.29 1)"/>
+      <use xlink:href="#rotor" transform="translate(104 -81) rotate(35)"/>
+      <use xlink:href="#rotor" transform="translate(-104 -81) scale(-1 1) rotate(35)"/>
+    </g>
+    <g color="#ffb461">
+      <use xlink:href="#arm" transform="translate(0 6) rotate(36) scale(1.29 1)"/>
+      <use xlink:href="#arm" transform="translate(0 6) scale(-1 1) rotate(36) scale(1.29 1)"/>
+      <use xlink:href="#rotor" transform="translate(104 81) scale(1 -1) rotate(54)"/>
+      <use xlink:href="#rotor" transform="translate(-104 81) rotate(54)"/>
+    </g>
+
+    <!-- Camera, chassis and component boards -->
+    <path d="M-14 47-43 97M14 47 43 97" stroke="#659368" stroke-width="3"/>
+    <path d="M-39 91-47 106M39 91 47 106" stroke="#184b3e" stroke-width="6" stroke-linecap="round"/>
+    <rect x="-21" y="-72" width="42" height="29" rx="6" fill="#184b3e" stroke="url(#alloy)" stroke-width="3"/>
+    <rect x="-12" y="-79" width="24" height="19" rx="3" fill="#16372f" stroke="#86b987"/>
+    <path d="M-9-76H9M-11-70H11M-8-66H8" stroke="#b1d8a2" stroke-width="2"/>
+    <use xlink:href="#plate" fill="url(#shell)" stroke="#143f32" stroke-width="7"/>
+    <use xlink:href="#plate" fill="none" stroke="url(#alloy)" stroke-width="2"/>
+    <path d="M-29-32-25 40-16 54H16L25 40 29-32 21-46H-21Z" fill="#113b2c" stroke="#48945e"/>
+    <path d="M-29-30V6M29-30V6" stroke="#b1d8a2" stroke-width="2"/>
+    <path d="M-28 17V38L-21 48M28 17V38L21 48" stroke="#ffb461" stroke-width="2"/>
+    <rect x="-21" y="-41" width="42" height="36" rx="5" fill="#367554" stroke="#b1d8a2" stroke-width="1.5"/>
+    <path d="M-19-34H-11M-19-29H-11M-19-24H-11M-19-19H-11M11-34H18M11-29H18M11-24H18M11-19H18" stroke="#dbecc8" stroke-width="2"/>
+    <rect x="-11" y="-36" width="22" height="22" rx="2" fill="#184b3e" stroke="#86b987"/>
+    <circle cy="-25" r="6" fill="#438268" stroke="#b1d8a2" stroke-width="2"/>
+    <circle cy="-25" r="2" fill="#fff6df"/>
+    <path d="M-12-9H13" stroke="#ffb461" stroke-width="3" stroke-dasharray="2 2"/>
+    <path d="M-10-4V8M0-4V8M10-4V8" stroke="#86b987" stroke-width="4"/>
+    <rect x="-20" y="6" width="40" height="37" rx="5" fill="#453f2f" stroke="#ffb461" stroke-width="1.5"/>
+    <path d="M0 11 12 30 0 25-12 30Z" fill="#ffb461"/>
+    <path d="M-12 36H12" stroke="#d59357" stroke-width="3" stroke-dasharray="4 2"/>
+    <path d="M-10 48H10M-8 54H8" stroke="#ffd695" stroke-width="2"/>
+    <use xlink:href="#bolt" x="-20" y="-46"/><use xlink:href="#bolt" x="20" y="-46"/>
+    <use xlink:href="#bolt" x="-17" y="56"/><use xlink:href="#bolt" x="17" y="56"/>
+  </g>
+
+  <!-- Component callouts -->
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g stroke="#32805b">
+      <path d="M234 92H248L313 157H397L416 138H428" stroke-width="1.7"/>
+      <circle cx="428" cy="138" r="4.5" fill="#a8daa0"/>
+      <circle cx="428" cy="138" r="9" opacity=".5"/>
+    </g>
+    <g stroke="#c95a23">
+      <path d="M174 238H248L313 173H397L413 189H429" stroke-width="1.7"/>
+      <circle cx="429" cy="189" r="4.5" fill="#ffb461"/>
+      <circle cx="429" cy="189" r="9" opacity=".5"/>
+    </g>
+  </g>
+  <g class="part" transform="translate(36 0)" color="#2c704e">
+    <g stroke="currentColor" fill="none" stroke-width="2.3" stroke-linecap="round">
+      <path d="M0 47v-6h6m14 0h6v6m0 8v6h-6M6 61H0v-6"/>
+      <circle cx="13" cy="51" r="5"/>
+    </g>
+    <text class="label" x="39" y="58">ONBOARD VISION</text>
+    <text class="name" y="96" textLength="182" lengthAdjust="spacingAndGlyphs">Raspberry Pi</text>
+    <text class="detail" y="128">YOLOv8</text>
+  </g>
+  <g class="part" transform="translate(36 147)" color="#b6491b">
+    <path d="M13 38 25 62 13 56 1 62Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+    <text class="label" x="39" y="58">FLIGHT CONTROL</text>
+    <text class="name" y="96" textLength="121" lengthAdjust="spacingAndGlyphs">Pixhawk</text>
+    <text class="detail" y="128">ArduPilot</text>
+  </g>
+
+  <!-- Aircraft to ground link -->
+  <path d="M471 189H488L513 164H735" fill="none" stroke="#de9863" stroke-width="2"/>
+  <path class="signal" d="M471 189H488L513 164H735" fill="none" stroke="#b6491b" stroke-width="5" stroke-dasharray=".1 27.9" stroke-linecap="round"/>
+  <g transform="translate(666 0)" text-anchor="middle">
+    <g fill="none" stroke="#b6491b" stroke-width="3.5" stroke-linecap="round">
+      <path d="M-21 90Q0 70 21 90M-14 97Q0 84 14 97M-7 104Q0 98 7 104"/>
+      <circle cy="111" r="1.5" fill="#b6491b"/>
+    </g>
+    <text y="145" font-size="26" font-weight="600" textLength="104" lengthAdjust="spacingAndGlyphs">MAVLink</text>
+  </g>
+
+  <!-- Ground station with a schematic waypoint route -->
+  <g transform="translate(824 65)">
+    <rect x="-90" width="180" height="124" rx="9" fill="#184b3e" stroke="url(#alloy)" stroke-width="3"/>
+    <rect x="-81" y="9" width="162" height="103" rx="3" fill="#def0bc"/>
+    <path d="M-81 91-57 79-40 80-17 57 5 53 31 30 51 33 72 9H81V112H-81Z" fill="#a8d495"/>
+    <rect x="-81" y="9" width="162" height="103" rx="3" fill="url(#mapGrid)"/>
+    <path d="M-81 81-65 69-46 70-19 47 3 44 24 23 46 27 62 9M-60 112-54 90-26 85-6 61 14 62 33 42 58 43 81 22M-36 112-24 98-9 96 10 73 25 73 45 55 63 56 81 42" fill="none" stroke="#5a9666" stroke-width="1.5" stroke-opacity=".45"/>
+    <path d="M-56 89-42 34 7 80 53 33" stroke="#fff6df" stroke-width="6" fill="none"/>
+    <path d="M-56 89-42 34 7 80 53 33" stroke="#b6491b" stroke-width="2.5" fill="none"/>
+    <use xlink:href="#waypoint" x="-56" y="89"/><use xlink:href="#waypoint" x="-42" y="34"/>
+    <use xlink:href="#waypoint" x="7" y="80"/><use xlink:href="#waypoint" x="53" y="33"/>
+    <path d="M38 48 30 69 25 59 15 56Z" fill="#ffb461" stroke="#8d381d" stroke-width="1.5"/>
+    <path d="M-102 120H102Q101 131 90 131H-90Q-101 131-102 120" fill="url(#alloy)"/>
+    <path d="M-20 121H20" stroke="#184b3e" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g color="#2c704e" text-anchor="middle">
+    <text class="label" x="822" y="239">GROUND STATION</text>
+    <text class="name" x="822" y="277" textLength="227" lengthAdjust="spacingAndGlyphs">Mission Planner</text>
+  </g>
+</svg>

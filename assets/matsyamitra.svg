@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 208" width="408" height="208" role="img" aria-labelledby="name description">
+<title id="name">MatsyaMitra</title><desc id="description">Fishers can ask about waves in Kannada and hear how recent the readings are. React Native, FastAPI, INCOIS.</desc>
+<defs>
+ <linearGradient id="panel" x2="1" y2=".4"><stop stop-color="#fffaec"/><stop offset="1" stop-color="#f1f7dc"/></linearGradient>
+ <radialGradient id="light" cx=".86" cy=".14" r=".68"><stop stop-color="#c1dda4" stop-opacity=".88"/><stop offset=".75" stop-color="#c1dda4" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#15604c" opacity=".13"/></pattern>
+</defs>
+<style>
+ text{font-family:'Segoe UI',Arial,sans-serif}
+ .float{animation:bob 3.7s ease-in-out infinite alternate}
+ .pulse{animation:pulse 2.3s ease-in-out infinite alternate}
+ .trail{animation:dash 8s linear infinite}
+ .scan{animation:scan 3.6s ease-in-out infinite alternate}
+ .pan{animation:pan 4s ease-in-out infinite alternate}
+ @keyframes bob{to{transform:translateY(4px)}}@keyframes pulse{to{opacity:.32}}
+ @keyframes dash{to{stroke-dashoffset:-88}}
+ @keyframes scan{from{transform:translateY(-26px)}to{transform:translateY(26px)}}
+ @keyframes pan{0%,20%{transform:translateX(-6px)}80%,100%{transform:translateX(6px)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="407" height="207" rx="16" fill="url(#panel)" stroke="#bfd6ae"/>
+<rect width="408" height="208" rx="16" fill="url(#light)"/>
+<rect x="257" y="7" width="145" height="98" rx="14" fill="url(#dots)"/>
+<text x="20" y="30" font-size="11.3" fill="#15604c" letter-spacing="1.3" font-weight="700">01  /  MARINE INTELLIGENCE</text>
+<text x="18" y="73" font-weight="700" font-size="31" style="font-family:Georgia,serif;font-style:italic" letter-spacing="-.75" fill="#143f33">MatsyaMitra</text>
+<g transform="translate(277 13)" stroke="#15604c" fill="none" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(3 0)">
+    <g class="float"><path d="M12 54H104L83 70H32Z" fill="#fda759"/><path d="M32 54V33H69L79 54Z" fill="#fef6dc"/><path d="M42 42h9m9 0h6M53 32V8l23 9-23 6M22 62h71"/><path d="M81 54l9-15M30 32h42"/></g>
+    <path d="M4 75q10-8 20 0t20 0t20 0t20 0t20 0" stroke-width="3.2"/>
+    <path d="M22 84q9-8 18 0t18 0t18 0t18 0" opacity=".48" class="pulse"/>
+    <path d="M30 15q-11 4-11 17M24 6Q8 13 8 32" opacity=".8" class="pulse"/>
+   </g></g>
+<text font-size="16.4" x="20" y="119" fill="#2c4539">Fishers can ask about waves in Kannada<tspan x="20" y="141">and hear how recent the readings are.</tspan></text>
+<g transform="translate(19 164)"><rect width="104" height="25" rx="7" fill="#15604c" opacity=".115"/><text x="52" y="17" text-anchor="middle" fill="#15604c" font-size="12.6" font-weight="600">React Native</text></g>
+<g transform="translate(130 164)"><rect width="69" height="25" rx="7" fill="#15604c" opacity=".115"/><text x="34.5" y="17" text-anchor="middle" fill="#15604c" font-size="12.6" font-weight="600">FastAPI</text></g>
+<g transform="translate(206 164)"><rect width="63" height="25" rx="7" fill="#15604c" opacity=".115"/><text x="31.5" y="17" text-anchor="middle" fill="#15604c" font-size="12.6" font-weight="600">INCOIS</text></g>
+<path d="M371 182l13-13m-12 0h12v12" stroke="#15604c" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

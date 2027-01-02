@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 368" width="1200" height="368" role="img" aria-labelledby="name desc">
+<title id="name">H.S. Shreyas</title>
+<desc id="desc">Full-stack developer working on applied AI and autonomous UAVs. A paper plane loops over green hills at sunrise.</desc>
+<defs>
+ <linearGradient id="sky" x2=".94" y2=".14"><stop stop-color="#fff8e7"/><stop offset=".6" stop-color="#fff5da"/><stop offset="1" stop-color="#ffdfa3"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffb256"/><stop offset="1" stop-color="#ff7c38"/></linearGradient>
+ <pattern id="stipple" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#f2a040"/></pattern>
+ <pattern id="grain" width="71" height="53" patternUnits="userSpaceOnUse">
+  <circle cx="0" cy="0" r="0.28" fill="#ffc876"/>
+<circle cx="43" cy="29" r="0.38" fill="#356445"/>
+<circle cx="15" cy="5" r="0.48000000000000004" fill="#ffc876"/>
+<circle cx="58" cy="34" r="0.5800000000000001" fill="#356445"/>
+<circle cx="30" cy="10" r="0.68" fill="#ffc876"/>
+<circle cx="2" cy="39" r="0.28" fill="#356445"/>
+<circle cx="45" cy="15" r="0.38" fill="#ffc876"/>
+<circle cx="17" cy="44" r="0.48000000000000004" fill="#356445"/>
+<circle cx="60" cy="20" r="0.5800000000000001" fill="#ffc876"/>
+<circle cx="32" cy="49" r="0.68" fill="#356445"/>
+<circle cx="4" cy="25" r="0.28" fill="#ffc876"/>
+<circle cx="47" cy="1" r="0.38" fill="#356445"/>
+<circle cx="19" cy="30" r="0.48000000000000004" fill="#ffc876"/>
+<circle cx="62" cy="6" r="0.5800000000000001" fill="#356445"/>
+<circle cx="34" cy="35" r="0.68" fill="#ffc876"/>
+<circle cx="6" cy="11" r="0.28" fill="#356445"/>
+<circle cx="49" cy="40" r="0.38" fill="#ffc876"/>
+<circle cx="21" cy="16" r="0.48000000000000004" fill="#356445"/>
+<circle cx="64" cy="45" r="0.5800000000000001" fill="#ffc876"/>
+<circle cx="36" cy="21" r="0.68" fill="#356445"/>
+<circle cx="8" cy="50" r="0.28" fill="#ffc876"/>
+<circle cx="51" cy="26" r="0.38" fill="#356445"/>
+<circle cx="23" cy="2" r="0.48000000000000004" fill="#ffc876"/>
+<circle cx="66" cy="31" r="0.5800000000000001" fill="#356445"/>
+<circle cx="38" cy="7" r="0.68" fill="#ffc876"/>
+<circle cx="10" cy="36" r="0.28" fill="#356445"/>
+<circle cx="53" cy="12" r="0.38" fill="#ffc876"/>
+<circle cx="25" cy="41" r="0.48000000000000004" fill="#356445"/>
+<circle cx="68" cy="17" r="0.5800000000000001" fill="#ffc876"/>
+<circle cx="40" cy="46" r="0.68" fill="#356445"/>
+<circle cx="12" cy="22" r="0.28" fill="#ffc876"/>
+<circle cx="55" cy="51" r="0.38" fill="#356445"/>
+<circle cx="27" cy="27" r="0.48000000000000004" fill="#ffc876"/>
+<circle cx="70" cy="3" r="0.5800000000000001" fill="#356445"/>
+<circle cx="42" cy="32" r="0.68" fill="#ffc876"/>
+<circle cx="14" cy="8" r="0.28" fill="#356445"/>
+<circle cx="57" cy="37" r="0.38" fill="#ffc876"/>
+<circle cx="29" cy="13" r="0.48000000000000004" fill="#356445"/>
+<circle cx="1" cy="42" r="0.5800000000000001" fill="#ffc876"/>
+<circle cx="44" cy="18" r="0.68" fill="#356445"/>
+<circle cx="16" cy="47" r="0.28" fill="#ffc876"/>
+<circle cx="59" cy="23" r="0.38" fill="#356445"/>
+<circle cx="31" cy="52" r="0.48000000000000004" fill="#ffc876"/>
+<circle cx="3" cy="28" r="0.5800000000000001" fill="#356445"/>
+<circle cx="46" cy="4" r="0.68" fill="#ffc876"/>
+<circle cx="18" cy="33" r="0.28" fill="#356445"/>
+<circle cx="61" cy="9" r="0.38" fill="#ffc876"/>
+<circle cx="33" cy="38" r="0.48000000000000004" fill="#356445"/>
+<circle cx="5" cy="14" r="0.5800000000000001" fill="#ffc876"/>
+<circle cx="48" cy="43" r="0.68" fill="#356445"/>
+<circle cx="20" cy="19" r="0.28" fill="#ffc876"/>
+<circle cx="63" cy="48" r="0.38" fill="#356445"/>
+<circle cx="35" cy="24" r="0.48000000000000004" fill="#ffc876"/>
+<circle cx="7" cy="0" r="0.5800000000000001" fill="#356445"/>
+<circle cx="50" cy="29" r="0.68" fill="#ffc876"/>
+<circle cx="22" cy="5" r="0.28" fill="#356445"/>
+<circle cx="65" cy="34" r="0.38" fill="#ffc876"/>
+<circle cx="37" cy="10" r="0.48000000000000004" fill="#356445"/>
+<circle cx="9" cy="39" r="0.5800000000000001" fill="#ffc876"/>
+<circle cx="52" cy="15" r="0.68" fill="#356445"/>
+<circle cx="24" cy="44" r="0.28" fill="#ffc876"/>
+<circle cx="67" cy="20" r="0.38" fill="#356445"/>
+<circle cx="39" cy="49" r="0.48000000000000004" fill="#ffc876"/>
+<circle cx="11" cy="25" r="0.5800000000000001" fill="#356445"/>
+<circle cx="54" cy="1" r="0.68" fill="#ffc876"/>
+<circle cx="26" cy="30" r="0.28" fill="#356445"/>
+<circle cx="69" cy="6" r="0.38" fill="#ffc876"/>
+<circle cx="41" cy="35" r="0.48000000000000004" fill="#356445"/>
+<circle cx="13" cy="11" r="0.5800000000000001" fill="#ffc876"/>
+<circle cx="56" cy="40" r="0.68" fill="#356445"/>
+<circle cx="28" cy="16" r="0.28" fill="#ffc876"/>
+<circle cx="0" cy="45" r="0.38" fill="#356445"/>
+<circle cx="43" cy="21" r="0.48000000000000004" fill="#ffc876"/>
+<circle cx="15" cy="50" r="0.5800000000000001" fill="#356445"/>
+<circle cx="58" cy="26" r="0.68" fill="#ffc876"/>
+<circle cx="30" cy="2" r="0.28" fill="#356445"/>
+<circle cx="2" cy="31" r="0.38" fill="#ffc876"/>
+<circle cx="45" cy="7" r="0.48000000000000004" fill="#356445"/>
+<circle cx="17" cy="36" r="0.5800000000000001" fill="#ffc876"/>
+<circle cx="60" cy="12" r="0.68" fill="#356445"/>
+<circle cx="32" cy="41" r="0.28" fill="#ffc876"/>
+<circle cx="4" cy="17" r="0.38" fill="#356445"/>
+<circle cx="47" cy="46" r="0.48000000000000004" fill="#ffc876"/>
+<circle cx="19" cy="22" r="0.5800000000000001" fill="#356445"/>
+<circle cx="62" cy="51" r="0.68" fill="#ffc876"/>
+<circle cx="34" cy="27" r="0.28" fill="#356445"/>
+<circle cx="6" cy="3" r="0.38" fill="#ffc876"/>
+<circle cx="49" cy="32" r="0.48000000000000004" fill="#356445"/>
+<circle cx="21" cy="8" r="0.5800000000000001" fill="#ffc876"/>
+<circle cx="64" cy="37" r="0.68" fill="#356445"/>
+<circle cx="36" cy="13" r="0.28" fill="#ffc876"/>
+<circle cx="8" cy="42" r="0.38" fill="#356445"/>
+ </pattern>
+ <clipPath id="frame"><rect width="1200" height="368" rx="26"/></clipPath>
+ <path id="twinkle" d="M0-21Q2-2 17 0Q2 2 0 21Q-2 2-17 0Q-2-2 0-21" fill="currentColor"/>
+ <g id="birds" fill="none" stroke="#245840" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M0 6q10-8 23 3q8-12 21-8M44 26q10-4 17 3q6-10 15-9"/></g>
+ <g id="cloud"><path d="M0 0c4-18 21-22 33-19 3-35 55-47 74-15 14-11 43-4 47 15 18-3 36 5 38 19Z" fill="#fffdf0"/><path d="M13 7h50m12 0h12m82-15h61" stroke="#fffdf0" stroke-linecap="round" stroke-width="4"/></g>
+ <g id="leaf">
+  <path d="M0 0C-22-29-15-65 1-82C19-61 19-22 0 0" fill="currentColor"/>
+  <path d="M0-1Q5-34 1-66" stroke="#f7dc87" stroke-width="1.8" opacity=".65" fill="none"/>
+ </g>
+ <g id="fern">
+  <path d="M0 0Q15-114 -17-184" stroke="currentColor" stroke-width="4" fill="none"/>
+  <use xlink:href="#leaf" transform="translate(4 -24) rotate(-66) scale(1)"/><use xlink:href="#leaf" transform="translate(4 -37) rotate(65) scale(1)"/>
+<use xlink:href="#leaf" transform="translate(4 -54) rotate(-57) scale(0.89)"/><use xlink:href="#leaf" transform="translate(4 -67) rotate(56) scale(0.89)"/>
+<use xlink:href="#leaf" transform="translate(4 -84) rotate(-48) scale(0.78)"/><use xlink:href="#leaf" transform="translate(4 -97) rotate(47) scale(0.78)"/>
+<use xlink:href="#leaf" transform="translate(-4 -114) rotate(-39) scale(0.6699999999999999)"/><use xlink:href="#leaf" transform="translate(-4 -127) rotate(38) scale(0.6699999999999999)"/>
+<use xlink:href="#leaf" transform="translate(-4 -144) rotate(-30) scale(0.56)"/><use xlink:href="#leaf" transform="translate(-4 -157) rotate(29) scale(0.56)"/>
+  <use xlink:href="#leaf" transform="translate(-10 -164) rotate(-13) scale(.57)"/>
+ </g>
+ <g id="tree"><path d="M0-75 23-35H12L33-5H-33L-12-35H-23Z" fill="currentColor"/><path d="M0-37V2" stroke="currentColor" stroke-width="6"/></g>
+ <g id="flower">
+  <ellipse rx="5" ry="12" cy="-14" transform="rotate(0)" fill="currentColor"/>
+<ellipse rx="5" ry="12" cy="-14" transform="rotate(40)" fill="currentColor"/>
+<ellipse rx="5" ry="12" cy="-14" transform="rotate(80)" fill="currentColor"/>
+<ellipse rx="5" ry="12" cy="-14" transform="rotate(120)" fill="currentColor"/>
+<ellipse rx="5" ry="12" cy="-14" transform="rotate(160)" fill="currentColor"/>
+<ellipse rx="5" ry="12" cy="-14" transform="rotate(200)" fill="currentColor"/>
+<ellipse rx="5" ry="12" cy="-14" transform="rotate(240)" fill="currentColor"/>
+<ellipse rx="5" ry="12" cy="-14" transform="rotate(280)" fill="currentColor"/>
+<ellipse rx="5" ry="12" cy="-14" transform="rotate(320)" fill="currentColor"/>
+  <circle r="9" fill="#ffb04a"/><circle r="5" fill="#663b20"/>
+ </g>
+</defs>
+<style>
+  text{font-family:'Segoe UI',Arial,Helvetica,sans-serif}
+  .title{font-family:Georgia,'Palatino Linotype',serif;font-weight:700;font-size:111px;font-style:italic;letter-spacing:-5px}
+  .flower{animation:gently 8s ease-in-out alternate infinite}
+  .glider{animation:lift 5.5s ease-in-out alternate infinite;transform-origin:898px 152px}
+  .flight{animation:dash 13s linear infinite}
+  .cloud{animation:drift 14s ease-in-out alternate infinite}
+  .blink{animation:pulse .92s steps(2,end) infinite}
+  .star{animation:pulse 3.6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.38}}
+  @keyframes gently{to{transform:rotate(28deg)}}
+  @keyframes lift{from{transform:translate(-6px,4px) rotate(-2deg)}to{transform:translate(9px,-9px) rotate(3deg)}}
+  @keyframes drift{to{transform:translateX(30px)}}
+  @keyframes dash{to{stroke-dashoffset:-200}}
+  .words,.line,.caret{animation:show 20s linear infinite;animation-fill-mode:backwards}
+  .words{animation-name:type}
+  .caret{animation-name:follow}
+  .blink{animation:pulse .95s steps(2) infinite}
+  .console text{font-family:Consolas,'Liberation Mono',monospace;font-size:25px}
+  @keyframes show{0%,24.98%{opacity:1}25%,100%{opacity:0}}
+  .line1,.line2,.line3{opacity:0;animation-fill-mode:none}
+  @keyframes type{0%,24.6%,100%{clip-path:inset(0 100% 0 0)}8.4%,21%{clip-path:inset(0 0 0 0)}}
+  @keyframes follow{0%,24.6%,100%{transform:translateX(0)}8.4%,21%{transform:translateX(var(--length))}}
+
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}.caret{display:none}}
+.small{display:none}
+@media (max-width:565px){
+ .small{display:inline}
+ .wide{display:none}
+ .title{font-size:125px;transform:translate(-10px,-3px) scale(1.12,1)}
+ .hello{font-size:29px;transform:translateY(-9px)}
+ .console text{font-size:35px}
+ .console{transform:translate(-43px,0) scale(1.38,1)}
+}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="368" fill="url(#sky)"/>
+<circle cx="1047" cy="212" r="184" fill="url(#stipple)" opacity=".48"/>
+<circle cx="1047" cy="212" r="164" fill="#ffd692"/>
+<circle cx="1047" cy="212" r="135" fill="url(#sun)"/>
+<g transform="translate(1027 141) scale(.94)"><use class="cloud" xlink:href="#cloud"/></g>
+<g transform="translate(753 98) scale(.75)"><use class="cloud" xlink:href="#cloud" style="animation-delay:-9s"/></g>
+<g transform="translate(930 198) scale(.68)"><use class="cloud" xlink:href="#cloud" style="animation-delay:-6s"/></g>
+<use xlink:href="#birds" transform="translate(1094 86) rotate(-9) scale(.75)"/>
+<use xlink:href="#birds" transform="translate(752 165) rotate(-7) scale(.52)"/>
+<path d="M670 341Q837 155 945 220Q1033 263 1111 205Q1183 151 1262 192V380H671Z" fill="#b4ce8d"/>
+<path d="M725 330Q808 242 902 263C1034 290 1068 175 1212 206V380H725Z" fill="#84b477"/>
+<path d="M760 337C916 281 914 310 977 268S1114 227 1233 255V369H730Z" fill="#4d9269"/>
+<path d="M887 379C929 319 1061 307 1068 278S1027 251 1068 239Q1008 255 1034 274T828 380Z" fill="#ffdf98"/>
+<path d="M0 320C92 288 282 390 497 352S703 276 883 312Q948 327 984 405H0Z" fill="#c6d792"/>
+<path d="M0 322Q125 292 328 369H514Q751 252 928 364L941 380H0Z" fill="#91b669"/>
+<path d="M638 343Q774 279 887 345L933 380H410Z" fill="url(#stipple)" opacity=".5"/>
+<path d="M0 279Q104 353 260 339Q374 329 482 373H0Z" fill="#569568"/>
+<path d="M0 312Q85 372 187 351T422 390H0Z" fill="#2c6e51"/>
+<path d="M700 382Q762 337 887 350T1080 310T1235 245V380Z" fill="#226146"/>
+<path d="M825 380Q982 376 1101 323L1200 259V382Z" fill="#184b3e"/>
+<g color="#2b6e51">
+<use xlink:href="#tree" transform="translate(831 232) scale(0.36)"/>
+<use xlink:href="#tree" transform="translate(857 221) scale(0.5)"/>
+<use xlink:href="#tree" transform="translate(844 229) scale(0.25)"/>
+<use xlink:href="#tree" transform="translate(1138 242) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(1158 245) scale(0.63)"/>
+<use xlink:href="#tree" transform="translate(1175 246) scale(0.94)"/>
+<use xlink:href="#tree" transform="translate(708 293) scale(0.68)"/>
+<use xlink:href="#tree" transform="translate(690 298) scale(0.47)"/>
+<use xlink:href="#tree" transform="translate(730 293) scale(0.49)"/>
+<use xlink:href="#tree" transform="translate(747 298) scale(0.26)"/>
+</g>
+<use xlink:href="#fern" transform="translate(15 347) rotate(-6) scale(.75)" color="#2d7855"/>
+<use xlink:href="#fern" transform="translate(-16 366) rotate(46) scale(.59)" color="#184b3e"/>
+<use xlink:href="#fern" transform="translate(1151 396) rotate(-22) scale(.73)" color="#246846"/>
+<use xlink:href="#fern" transform="translate(1183 395) rotate(13) scale(.96)" color="#184b3e"/>
+<use xlink:href="#fern" transform="translate(1173 395) rotate(-41) scale(.94)" color="#94c378"/>
+<use xlink:href="#fern" transform="translate(1013 396) rotate(-58) scale(.48)" color="#eab04d"/>
+<g transform="translate(80 330) scale(0.75)" color="#fff5d6"><use class="flower" xlink:href="#flower"/></g>
+<g transform="translate(119 349) scale(0.51)" color="#ff9140"><use class="flower" xlink:href="#flower"/></g>
+<g transform="translate(195 352) scale(0.35)" color="#fff6ce"><use class="flower" xlink:href="#flower"/></g>
+<g transform="translate(1121 308) scale(0.87)" color="#ff9d43"><use class="flower" xlink:href="#flower"/></g>
+<g transform="translate(1175 264) scale(0.64)" color="#ffedbc"><use class="flower" xlink:href="#flower"/></g>
+<g transform="translate(1081 358) scale(0.5)" color="#fff9da"><use class="flower" xlink:href="#flower"/></g>
+<g transform="translate(784 349) scale(0.41)" color="#fffce0"><use class="flower" xlink:href="#flower"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path class="flight" d="M618 268C723 288 845 148 751 198C690 232 818 261 890 148" stroke="#b6571d" stroke-width="3.3" stroke-dasharray="9 11"/>
+ <g class="glider" stroke="#214633" stroke-width="4.1">
+  <path d="M807 108L1005 41 914 169 885 134 859 161 857 125Z" transform="translate(0 8)" fill="#c0741e" opacity=".26" stroke="none"/>
+  <path d="M860 162L857 125 1005 41Z" fill="#e67428"/>
+  <path d="M860 162L912 131 882 115Z" fill="#44744d"/>
+  <path d="M807 108L1005 41 857 125Z" fill="#fffdf0"/>
+  <path d="M875 121L1005 41 919 170Z" fill="#fff7d9"/>
+  <path d="M883 123L987 57 918 162Z" fill="#ffb357" stroke="none"/>
+  <path d="M807 108L1005 41" stroke-width="3"/>
+ </g>
+</g>
+<use xlink:href="#twinkle" color="#f79239" x="691" y="102" class="star"/>
+<use xlink:href="#twinkle" color="#317451" transform="translate(715 81) scale(.55)"/>
+<use xlink:href="#twinkle" color="#ee8c30" transform="translate(54 119) scale(.57)"/>
+<use xlink:href="#twinkle" color="#dc6e24" transform="translate(1163 43) scale(.65)" class="star"/>
+<g fill="none" stroke="#e57d27" stroke-width="5" stroke-linecap="round" transform="translate(74 54)"><path d="M-7 12l-24 -4M-6 0l-15-18M8-6l1-21"/></g>
+<text class="hello" x="96" y="68" font-size="24" font-weight="700" letter-spacing="5" fill="#995319">HEY, I’M</text>
+<text x="87" y="181" class="title" textLength="589" lengthAdjust="spacingAndGlyphs" fill="#ffbc73">H.S. Shreyas</text>
+<text x="84" y="175" class="title" textLength="589" lengthAdjust="spacingAndGlyphs" fill="#174a38">H.S. Shreyas</text>
+<path d="M88 197Q255 178 450 201Q297 191 88 205Z" fill="#ff9a43"/>
+<text class="small" x="88" y="248" fill="#204431" font-size="41" font-weight="bold" textLength="570" lengthAdjust="spacingAndGlyphs">Full-stack · AI · UAVs</text>
+<text class="wide" x="89" y="248" font-size="28" font-weight="600" fill="#214d3c" textLength="585" lengthAdjust="spacingAndGlyphs">Full-stack developer  ·  Applied AI  ·  UAVs</text>
+<g class="console"><g transform="translate(119 299)" class="line line0" style="animation-delay:0s">
+   <text fill="#c14e19" x="-30" y="0" font-weight="bold">&gt;</text>
+   <text class="words" style="animation-delay:0s;animation-timing-function:steps(26,end)" textLength="364" lengthAdjust="spacingAndGlyphs" fill="#35684d">Making Kannada voice tools</text>
+   <g class="caret" style="animation-delay:0s;animation-timing-function:steps(26,end);--length:364px"><rect x="4" y="-19" width="3" height="24" fill="#d45a1e" class="blink"/></g>
+ </g>
+<g transform="translate(119 299)" class="line line1" style="animation-delay:5s">
+   <text fill="#c14e19" x="-30" y="0" font-weight="bold">&gt;</text>
+   <text class="words" style="animation-delay:5s;animation-timing-function:steps(26,end)" textLength="364" lengthAdjust="spacingAndGlyphs" fill="#35684d">Flying with Soaring Eagles</text>
+   <g class="caret" style="animation-delay:5s;animation-timing-function:steps(26,end);--length:364px"><rect x="4" y="-19" width="3" height="24" fill="#d45a1e" class="blink"/></g>
+ </g>
+<g transform="translate(119 299)" class="line line2" style="animation-delay:10s">
+   <text fill="#c14e19" x="-30" y="0" font-weight="bold">&gt;</text>
+   <text class="words" style="animation-delay:10s;animation-timing-function:steps(22,end)" textLength="308" lengthAdjust="spacingAndGlyphs" fill="#35684d">Teaching drones to see</text>
+   <g class="caret" style="animation-delay:10s;animation-timing-function:steps(22,end);--length:308px"><rect x="4" y="-19" width="3" height="24" fill="#d45a1e" class="blink"/></g>
+ </g>
+<g transform="translate(119 299)" class="line line3" style="animation-delay:15s">
+   <text fill="#c14e19" x="-30" y="0" font-weight="bold">&gt;</text>
+   <text class="words" style="animation-delay:15s;animation-timing-function:steps(24,end)" textLength="336" lengthAdjust="spacingAndGlyphs" fill="#35684d">Building Python backends</text>
+   <g class="caret" style="animation-delay:15s;animation-timing-function:steps(24,end);--length:336px"><rect x="4" y="-19" width="3" height="24" fill="#d45a1e" class="blink"/></g>
+ </g></g>
+<rect width="1200" height="368" fill="url(#grain)" opacity=".13"/>
+</g>
+</svg>
